@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Liluna is a local music player for Android whose background takes its colors from the album cover.</b><br>
+  <b>Liluna is a local music player for Android. It plays the albums and songs stored on your phone.</b><br>
   Free, no ads, collects no data.
 </p>
 

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Liluna 是一個 Android 本機音樂播放器，背景會跟著專輯封面變顏色。</b><br>
+  <b>Liluna 是一個 Android 本機音樂播放器，播放你存在手機裡的專輯和歌曲。</b><br>
   免費，沒有廣告，不收集任何資料。
 </p>
 
