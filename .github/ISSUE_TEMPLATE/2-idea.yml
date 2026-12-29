@@ -1,16 +1,16 @@
-name: 提个建议
-description: 想要的功能，或者用着不顺手的地方
+name: 提个建议 / Suggest something
+description: 想要的功能，或者用着不顺手的地方 / A feature you want, or something awkward to use
 labels: ["enhancement"]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: 你想要什么
+      label: 你想要什么 / What would you like
       description: 说说平时是在什么时候需要它，比只写功能名更有用。
     validations:
       required: true
   - type: textarea
     id: more
     attributes:
-      label: 其它想说的
+      label: 其它想说的 / Anything else
       description: 别的 App 里做得好的例子、截图都可以，没有就空着。

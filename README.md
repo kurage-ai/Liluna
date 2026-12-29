@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <b>简体中文</b> · <a href="readme/README.zh-TW.md">繁體中文</a> · <a href="readme/README.en.md">English</a> · <a href="readme/README.ja.md">日本語</a> · <a href="readme/README.ko.md">한국어</a>
+</p>
+
+<p align="center">
   <b>Liluna 是一个安卓本地音乐播放器，背景会跟着专辑封面变颜色。</b><br>
   免费，没有广告，不收集任何数据。
 </p>
@@ -100,4 +104,4 @@ DSD 会转成 88.2 或 176.4 kHz 的 PCM 播放。用 DST 压缩过的 DFF 和 S
 
 截图里的专辑封面和艺术家照片，版权归各自的所有者。
 
-设计与制作 · 海月藍
+设计与制作 · 海月藍 和 Claude
