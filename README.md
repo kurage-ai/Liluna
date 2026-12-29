@@ -19,7 +19,9 @@
 
 **[下载 Liluna-0.1.0-beta.1.apk](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.1/Liluna-0.1.0-beta.1.apk)**
 
-这是第一个公测版。以后的版本也都放在 [Releases](https://github.com/kurage-ai/Liluna/releases) 里，网盘链接弄好以后会写在这里。
+打不开或者下载慢，就用[百度网盘](https://pan.baidu.com/s/10ntIFm6mQijEW4j_lKvPjw?pwd=vfsp)，提取码 `vfsp`。
+
+这是第一个公测版。以后的版本也都放在 [Releases](https://github.com/kurage-ai/Liluna/releases) 和网盘里。
 
 - 需要安卓 7.0 以上，64 位（arm64）手机
 - 安装包约 29 MB
