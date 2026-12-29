@@ -1,0 +1,40 @@
+name: 遇到了问题
+description: 闪退、放不出声音、显示不对，都写在这里
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 谢谢你愿意说。这里所有人都能看到，请不要写手机号、邮箱这类个人信息。
+  - type: textarea
+    id: what
+    attributes:
+      label: 出了什么问题
+      description: 是怎么操作的，看到了什么。能稳定重现的话，写一下步骤。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 机型和系统版本
+      placeholder: 例如：小米 14，安卓 15
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Liluna 的版本
+      description: 在「设置 › 关于」里能看到。
+      placeholder: 例如：0.1.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: 歌曲的格式
+      description: 和某首歌有关的话写一下，没有就空着。
+      placeholder: 例如：FLAC 24/96，或者 SACD ISO
+  - type: textarea
+    id: shots
+    attributes:
+      label: 截图或录屏
+      description: 有的话直接拖进来，没有就空着。
