@@ -17,9 +17,9 @@
 
 ## Download
 
-**[Download Liluna-0.1.0-beta.1.apk](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.1/Liluna-0.1.0-beta.1.apk)**
+**[Download Liluna-0.1.0-beta.2.apk](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.2/Liluna-0.1.0-beta.2.apk)**
 
-This is the first public beta. Later versions will be on the [Releases](https://github.com/kurage-ai/Liluna/releases) page too.
+Liluna is in public beta. See [Releases](https://github.com/kurage-ai/Liluna/releases) for every version and what changed.
 
 - Android 7.0 or later on a 64-bit (arm64) phone
 - About 29 MB

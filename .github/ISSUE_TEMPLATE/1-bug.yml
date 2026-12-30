@@ -24,7 +24,7 @@ body:
     attributes:
       label: Liluna 的版本 / Liluna version
       description: 在「设置 › 关于」里能看到。
-      placeholder: 例如：0.1.0-beta.1
+      placeholder: 例如：0.1.0-beta.2
     validations:
       required: true
   - type: input

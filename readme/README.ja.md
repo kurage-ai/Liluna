@@ -17,9 +17,9 @@
 
 ## ダウンロード
 
-**[Liluna-0.1.0-beta.1.apk をダウンロード](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.1/Liluna-0.1.0-beta.1.apk)**
+**[Liluna-0.1.0-beta.2.apk をダウンロード](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.2/Liluna-0.1.0-beta.2.apk)**
 
-最初の公開ベータ版です。今後のバージョンも [Releases](https://github.com/kurage-ai/Liluna/releases) で公開します。
+現在は公開ベータ版です。各バージョンの変更点は [Releases](https://github.com/kurage-ai/Liluna/releases) にあります。
 
 - Android 7.0 以降、64 ビット（arm64）のスマートフォン
 - 約 29 MB
