@@ -8,7 +8,7 @@
 
 <p align="center">
   <b>Liluna 是一個 Android 本機音樂播放器，播放你存在手機裡的專輯和歌曲。</b><br>
-  免費，沒有廣告，不收集任何資料。
+  沒有廣告，不收集任何資料。
 </p>
 
 <p align="center">
