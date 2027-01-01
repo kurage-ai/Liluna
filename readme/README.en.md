@@ -96,6 +96,7 @@ The interface comes in Simplified Chinese, Traditional Chinese, English, Japanes
 | All Files Access | Read .lrc lyrics and SACD images, and save edited song info back to the file | No |
 | Notifications | Show playback controls in the notification shade and on the lock screen | No |
 | Unrestricted Background Use | Keep the system from stopping playback after the screen locks | No |
+| Display Over Other Apps | Show floating lyrics, only needed if you turn them on | No |
 
 The internet is only used to find artist photos (Apple Music, NetEase Cloud Music and Deezer). Only the artist’s name is sent, and you can turn this off in Settings. Your listening history stays on your phone.
 
