@@ -17,7 +17,7 @@
 
 ## 다운로드
 
-**[Liluna-0.1.0-beta.2.apk 다운로드](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.2/Liluna-0.1.0-beta.2.apk)**
+**[Liluna-0.1.0-beta.3.apk 다운로드](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.3/Liluna-0.1.0-beta.3.apk)**
 
 지금은 공개 베타예요. 버전별 변경 사항은 [Releases](https://github.com/kurage-ai/Liluna/releases)에 있어요.
 

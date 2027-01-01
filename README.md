@@ -17,7 +17,7 @@
 
 ## 下载
 
-**[下载 Liluna-0.1.0-beta.2.apk](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.2/Liluna-0.1.0-beta.2.apk)**
+**[下载 Liluna-0.1.0-beta.3.apk](https://github.com/kurage-ai/Liluna/releases/download/v0.1.0-beta.3/Liluna-0.1.0-beta.3.apk)**
 
 现在是公测版，每一版改了什么都写在 [Releases](https://github.com/kurage-ai/Liluna/releases) 里。
 
