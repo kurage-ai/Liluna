@@ -61,7 +61,7 @@ DSD is converted to 88.2 or 176.4 kHz PCM for playback. DST-compressed DFF files
 **Player and lyrics**
 
 - Three player styles: Standard, Immersive, and a spinning Vinyl record, all colored from the cover
-- Lyrics highlight word by word, with translations; for .lrc files that only have line timing, word timing is estimated
+- Lyrics highlight word by word, with translations; .lrc files with only line timing highlight line by line
 - Tap a line to play from there, and shift the timing per song if the lyrics run early or late
 
 **Sound**
